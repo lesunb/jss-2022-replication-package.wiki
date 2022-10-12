@@ -12,7 +12,7 @@ To generate your own experiments using our replication package:
 
 You should then be able to follow the replication-package, replacing trials.json with your own.
 
-[https://github.com/lesunb/jss-2022-replication-package](replication-package)
+[replication-package](https://github.com/lesunb/jss-2022-replication-package)
 
 2. Fork https://github.com/lesunb/morse_simulation replacing trials.json with your own.
 3. Execute with the instructions on [[README.md](http://readme.md/)](http://README.md). (Tested on Ubuntu 20.04)
