@@ -1,4 +1,4 @@
-# Generate your own experiment
+# Generate and Execute your own experiment
 
 To generate your own experiments using our replication package:
 
