@@ -10,9 +10,9 @@ To generate your own experiments using our replication package:
 
 - After executing this script it will generate a  folder for the experiments with a “/trials.json” file in it. This specifies the trials to be executed in the simulator, including the initial configuration of the robots and their planned missions.
 
-You should then be able to follow the replication-package, replacing trials.json with your own.
+You should then be able to follow the [replication-package](https://github.com/lesunb/jss-2022-replication-package), replacing trials.json with your own.
 
-[replication-package](https://github.com/lesunb/jss-2022-replication-package)
+
 
 2. Fork https://github.com/lesunb/morse_simulation replacing trials.json with your own.
 3. Execute with the instructions on [[README.md](http://readme.md/)](http://README.md). (Tested on Ubuntu 20.04)
