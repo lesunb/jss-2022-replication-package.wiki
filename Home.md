@@ -6,17 +6,13 @@ To generate your own experiments using our replication package:
 
 [https://github.com/lesunb/hmrs_mission_control](https://github.com/lesunb/hmrs_mission_control)
 
-- evaluation/ folder has the infrastructure to generate a experiment
-- The script that we used to generate the experiment on the paper:  `experiment_gen_lab_samples/experiment_gen.py` , it can be forked to generate another experiment.
-- After installing the dependencies, it should be executable with:
+- evaluation/ folder has the infrastructure to generate a experiment. The script that we used to generate the experiment on the paper:  `experiment_gen_lab_samples/experiment_gen.py` and it can be forked to generate an experiment with different parameters.
 
- `python evaluation/experiment_gen_lab_samples/experiment_gen.py`
-
-- After executing this script it will generate a  folder for the experiments and with a “/trials.json” file in it. This specifies the trials to be executed in the simulator, including the initial configuration of the robots and their planned missions.
+- After executing this script it will generate a  folder for the experiments with a “/trials.json” file in it. This specifies the trials to be executed in the simulator, including the initial configuration of the robots and their planned missions.
 
 You should then be able to follow the replication-package, replacing trials.json with your own.
 
-[https://github.com/lesunb/jss-2022-replication-package/tree/main/controlled_experiment](https://github.com/lesunb/jss-2022-replication-package/tree/main/controlled_experiment)
+[https://github.com/lesunb/jss-2022-replication-package](replication-package)
 
 2. Fork https://github.com/lesunb/morse_simulation replacing trials.json with your own.
 3. Execute with the instructions on [[README.md](http://readme.md/)](http://README.md). (Tested on Ubuntu 20.04)
